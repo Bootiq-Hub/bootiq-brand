@@ -1,0 +1,1 @@
+Pro veškerou práci s prezentacemi nejprve přečti PRAVIDLA-PREZENTACI.md. Je to jediný autoritativní manuál. Používej pouze lokální šablony, CSS, fonty a assets v této složce. archiv/ je historický, nikoli další zdroj pravidel. Webové styly mimo tuto složku nečti ani neupravuj.

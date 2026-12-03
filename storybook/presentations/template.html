@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Název prezentace — BOOTIQ</title>
+  <!-- Lokální brand + styly vyhrazené prezentacím; pořadí CSS zachovat. -->
+  <link rel="stylesheet" href="./presentation-base.css">
+  <link rel="stylesheet" href="./bootiq-presentation.css">
+  <script src="./bootiq-slides.js" defer></script>
+</head>
+<body class="bootiq-presentation">
+
+  <!-- SLIDE 1: Titulní (rodina 1) -->
+  <section class="slide slide--title presentation-title-split"><div class="presentation-title-copy"><span class="overline">Smart Digital Solutions</span><h1>Název<br><span class="accent">prezentace</span></h1><p class="b1">Jedna dvě věty o tom, co společně probereme.</p><p class="b2 muted">Jméno Příjmení · pozice · datum</p></div><div class="presentation-title-visual"><div class="presentation-title-placeholder"><span class="b2">Místo pro váš obrázek</span><span class="b3 muted">Pravá polovina · možný přesah za okraje</span></div></div></section>
+
+  <!-- SLIDE 2: Kapitola / oddělovač (rodina 2) — varianty: slide--photo, slide--cursors, slide--squares -->
+  <section class="slide slide--section slide--cursors">
+    <span class="overline">Kapitola 01</span>
+    <h2>Úvod</h2>
+    <p class="subtitle">Krátký předěl mezi bloky prezentace.</p>
+  </section>
+
+  <!-- SLIDE 3: Obsah prezentace / TOC (rodina 3) — čísla se generují automaticky -->
+  <section class="slide slide--toc">
+    <span class="overline">Obsah prezentace</span>
+    <div class="toc-grid">
+      <div class="toc-media">náhled / notebook</div>
+      <ol class="toc">
+        <li>O nás</li>
+        <li>Co nabízíme</li>
+        <li>Jak pracujeme</li>
+        <li>Reference</li>
+        <li>Kontakt</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SLIDE 4: Text (rodina 4) — varianty: slide--right, slide--cols -->
+  <section class="slide slide--text">
+    <span class="overline">O nás</span>
+    <h2>Nadpis textového slidu</h2>
+    <div class="prose">
+      <p>Odstavec textu. <strong>Tučné</strong> pro důraz, <em>em pro žlutý akcent</em>.</p>
+      <p>Druhý odstavec — držte se max tří krátkých odstavců na slide.</p>
+    </div>
+  </section>
+
+  <!-- SLIDE 5: Odrážkový seznam (rodina 5) -->
+  <section class="slide slide--bullets">
+    <span class="overline">Proč my</span>
+    <h2>Klíčové body</h2>
+    <ul>
+      <li>První bod — stručně a jasně.</li>
+      <li>Druhý bod.</li>
+      <li>Třetí bod.</li>
+    </ul>
+  </section>
+
+  <!-- SLIDE 6: Obsahový s panelem -->
+  <section class="slide">
+    <span class="overline">Sekce</span>
+    <h2>Nadpis obsahového slidu</h2>
+    <p>Odstavec textu s <em>akcentem</em>.</p>
+    <div class="panel">
+      <h3>Zvýrazněný panel</h3>
+      <p>Pro klíčové sdělení nebo shrnutí.</p>
+    </div>
+  </section>
+
+  <!-- SLIDE 7: Dva sloupce -->
+  <section class="slide slide--split">
+    <span class="overline">Srovnání</span>
+    <h2>Dvousloupcový slide</h2>
+    <div class="columns">
+      <div>
+        <h3>Levý sloupec</h3>
+        <p>Text, seznam nebo obrázek.</p>
+      </div>
+      <div>
+        <h3>Pravý sloupec</h3>
+        <p>Text, seznam nebo obrázek.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 8: Statistiky -->
+  <section class="slide slide--stats">
+    <span class="overline">Čísla</span>
+    <h2>BOOTIQ v číslech</h2>
+    <div class="stats">
+      <div class="stat"><div class="value">250+</div><div class="label">milionů roční obrat</div></div>
+      <div class="stat"><div class="value">500+</div><div class="label">úspěšných projektů</div></div>
+      <div class="stat"><div class="value">20+</div><div class="label">let zkušeností</div></div>
+    </div>
+  </section>
+
+  <!-- SLIDE 9: Citace -->
+  <section class="slide">
+    <span class="overline">Reference</span>
+    <blockquote>
+      „Text citace klienta."
+      <footer>Jméno Příjmení — pozice, firma</footer>
+    </blockquote>
+  </section>
+
+  <!-- SLIDE 10: Závěr -->
+  <section class="slide slide--end presentation-close"><div class="presentation-close-grid"><div class="presentation-close-copy"><h1>Pojďme do toho<br><em>společně</em></h1><p class="b1">Domluvme si krátkou schůzku nad vaším zadáním.</p><div class="presentation-close-contact"><figure class="presentation-sales-photo"><img src="./assets/sales-placeholder-filip-mejzlik.png" alt="Filip Mejzlik — ukázková fotografie obchodníka" width="320" height="440"><figcaption class="b3 muted">Ukázková fotografie</figcaption></figure><div><p class="b1-bold">Jméno a příjmení</p><p class="b2 muted">Obchodní pozice</p><p class="b2">jmeno.prijmeni@bootiq.io<br>+420 000 000 000</p></div></div></div><div class="presentation-qr-slot" role="img" aria-label="Místo pro QR kód, zatím neobsahuje funkční kód"><span class="b1-bold">QR kód</span><span class="b3 muted">Místo pro kontakt<br>nebo odkaz</span></div></div></section>
+
+</body>
+</html>

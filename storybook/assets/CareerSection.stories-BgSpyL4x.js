@@ -1,0 +1,11 @@
+import{j as e}from"./jsx-runtime-DFAAy_2V.js";import{S as p}from"./Section-XquApAsF.js";import{a as u,C as t}from"./CareerItem-CHAC_AL5.js";import{S as k}from"./SectionHeading-BfVWWntM.js";import"./index-Bc2G9s8g.js";function i({overline:a="Otevřené pozice",title:o="Právě máme v hledáčku",perex:d,children:l,...c}){return e.jsx(p,{heading:o&&e.jsx(k,{overline:a,title:o,perex:d}),...c,children:e.jsx(u,{children:l})})}i.__docgenInfo={description:`Bloková sekce nabízených pozic (web: /kariera) — kompozice
+Section + SectionHeading + CareerList.`,methods:[],displayName:"CareerSection",props:{overline:{required:!1,tsType:{name:"ReactNode"},description:'Overline nad nadpisem (web: „Otevřené pozice").',defaultValue:{value:"'Otevřené pozice'",computed:!1}},title:{required:!1,tsType:{name:"ReactNode"},description:'Nadpis sekce (web: „Právě máme v hledáčku").',defaultValue:{value:"'Právě máme v hledáčku'",computed:!1}},perex:{required:!1,tsType:{name:"ReactNode"},description:"Perex pod nadpisem."},children:{required:!1,tsType:{name:"ReactNode"},description:"Řádky pozic — `<CareerItem/>` elementy, vykreslí se v `<CareerList/>`."}},composes:["Omit"]};const y={title:"Bloky/CareerSection",component:i,parameters:{layout:"fullscreen"}},r={name:"Základní (web /kariera)",args:{perex:"BOOTIQ je dynamická firma a aktuálně potřebujeme obsadit tyto role."},render:a=>e.jsxs(i,{...a,children:[e.jsx(t,{position:"Senior Java Developer",href:"#",meta:["Praha / Plzeň / Jihlava","Fulltime","Senior"]}),e.jsx(t,{position:"IT Recruiter/ka",href:"#",meta:["Praha","Fulltime","Medior"]})]})};var n,s,m;r.parameters={...r.parameters,docs:{...(n=r.parameters)==null?void 0:n.docs,source:{originalSource:`{
+  name: 'Základní (web /kariera)',
+  args: {
+    perex: 'BOOTIQ je dynamická firma a aktuálně potřebujeme obsadit tyto role.'
+  },
+  render: args => <CareerSection {...args}>
+      <CareerItem position="Senior Java Developer" href="#" meta={['Praha / Plzeň / Jihlava', 'Fulltime', 'Senior']} />
+      <CareerItem position="IT Recruiter/ka" href="#" meta={['Praha', 'Fulltime', 'Medior']} />
+    </CareerSection>
+}`,...(m=(s=r.parameters)==null?void 0:s.docs)==null?void 0:m.source}}};const C=["Zakladni"];export{r as Zakladni,C as __namedExportsOrder,y as default};

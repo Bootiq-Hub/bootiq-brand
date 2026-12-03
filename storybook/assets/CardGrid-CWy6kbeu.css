@@ -1,0 +1,1 @@
+@charset "UTF-8";._grid_1jvm1_6{box-sizing:border-box;width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(18.75rem,1fr));gap:var(--space-5);align-items:stretch}@media (max-width: 520px){._grid_1jvm1_6{grid-template-columns:1fr}}

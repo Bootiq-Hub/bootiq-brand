@@ -1,0 +1,8 @@
+import{j as a}from"./jsx-runtime-DFAAy_2V.js";import{C as c}from"./ContactSection-BHnYGxo1.js";import{C as s}from"./ContactItem-B7fN5L3Z.js";import"./index-Bc2G9s8g.js";import"./Section-XquApAsF.js";import"./SectionHeading-BfVWWntM.js";const l=a.jsxs(a.Fragment,{children:[a.jsx(s,{name:"Filip Mejzlik",position:"Obchodní manažer",phone:"+420 730 102 115",email:"filip.mejzlik@bootiq.io",image:a.jsx("img",{src:"https://picsum.photos/seed/filip/160/220",alt:"",width:160,height:220})}),a.jsx(s,{name:"Michal Hacker",position:"CEO",phone:"+420 777 202 316",email:"michal.hacker@bootiq.io",image:a.jsx("img",{src:"https://picsum.photos/seed/michal/160/220",alt:"",width:160,height:220})}),a.jsx(s,{name:"Kateřina Marešová",position:"HR manažerka",phone:"+420 725 913 630",email:"katerina.maresova@bootiq.io",image:a.jsx("img",{src:"https://picsum.photos/seed/katka/160/220",alt:"",width:160,height:220})})]}),x={title:"Bloky/ContactSection",component:c,parameters:{layout:"fullscreen"},tags:["autodocs"],argTypes:{title:{control:"text"}},args:{children:l}},t={name:"Základní"},e={name:"Vlastní nadpis",args:{title:"Kontaktujte nás"}};var o,i,n;t.parameters={...t.parameters,docs:{...(o=t.parameters)==null?void 0:o.docs,source:{originalSource:`{
+  name: 'Základní'
+}`,...(n=(i=t.parameters)==null?void 0:i.docs)==null?void 0:n.source}}};var r,m,p;e.parameters={...e.parameters,docs:{...(r=e.parameters)==null?void 0:r.docs,source:{originalSource:`{
+  name: 'Vlastní nadpis',
+  args: {
+    title: 'Kontaktujte nás'
+  }
+}`,...(p=(m=e.parameters)==null?void 0:m.docs)==null?void 0:p.source}}};const f=["Zakladni","VlastniNadpis"];export{e as VlastniNadpis,t as Zakladni,f as __namedExportsOrder,x as default};

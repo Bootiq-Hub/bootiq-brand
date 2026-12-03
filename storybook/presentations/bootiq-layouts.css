@@ -1,0 +1,329 @@
+/* Reusable presentation-only layouts. Requires bootiq-presentation.css. */
+body.bootiq-presentation {
+  --presentation-card-bg:#1e1e1e;
+  --presentation-card-gradient:linear-gradient(248deg,rgba(255,255,255,.07) 12%,rgba(255,255,255,0) 71%);
+  --presentation-card-border:rgba(255,255,255,.10);
+  --presentation-card-radius:20px;
+}
+body.bootiq-presentation .kit-slide {padding:128px 134px; gap:32px; align-items:stretch; text-align:left;}
+body.bootiq-presentation .kit-slide > * {max-width:none; margin:0;}
+body.bootiq-presentation .kit-slide > h1 {max-width:1450px;}
+body.bootiq-presentation .kit-slide > h2 {max-width:1450px;}
+body.bootiq-presentation .kit-grid {display:grid;gap:28px;grid-template-columns:repeat(3,minmax(0,1fr));}
+body.bootiq-presentation .kit-cols-2 {grid-template-columns:repeat(2,minmax(0,1fr));}
+body.bootiq-presentation .kit-cols-4 {grid-template-columns:repeat(4,minmax(0,1fr));}
+body.bootiq-presentation .kit-card {padding:32px;border:1px solid var(--presentation-card-border);border-radius:var(--presentation-card-radius);background:var(--presentation-card-gradient) var(--presentation-card-bg);min-width:0;}
+body.bootiq-presentation .kit-card h3 {margin:18px 0;}
+body.bootiq-presentation .kit-card p {margin:0;}
+body.bootiq-presentation .kit-note {position:absolute;bottom:66px;left:134px;right:134px;}
+body.bootiq-presentation .kit-lead {max-width:1120px;}
+body.bootiq-presentation .kit-divider {align-items:center;text-align:center;}
+body.bootiq-presentation .kit-statement {padding:56px 0;}
+body.bootiq-presentation .kit-statement h2 {margin:0 0 40px;}
+body.bootiq-presentation .kit-timeline {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;}
+body.bootiq-presentation .kit-table {width:100%;border-collapse:collapse;}
+body.bootiq-presentation .kit-table :is(th,td) {padding:28px;text-align:left;border-bottom:1px solid var(--color-border-default);}
+body.bootiq-presentation .kit-table th {--presentation-color:#ffcc00;}
+body.bootiq-presentation .kit-quote {padding:40px 56px;}
+body.bootiq-presentation .kit-quote h2 {margin:0 0 32px;}
+
+/* Four content quadrants around one editable central topic. */
+body.bootiq-presentation .kit-matrix {position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 40px;isolation:isolate;}
+body.bootiq-presentation .kit-matrix-card {position:relative;min-height:248px;padding:36px 160px 36px 36px;background:#191919;border:1px solid var(--color-border-default);border-radius:12px;}
+body.bootiq-presentation .kit-matrix-card:nth-child(even) {padding:36px 36px 36px 160px;}
+body.bootiq-presentation .kit-matrix-card h3 {margin:0 0 22px;}
+body.bootiq-presentation .kit-matrix-card p {margin:0;}
+body.bootiq-presentation .kit-matrix-center {position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:260px;height:260px;padding:26px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:50%;background:#ffcc00;z-index:2;--presentation-color:#191919;--presentation-size:28px;--presentation-weight:550;--presentation-leading:1.2;--presentation-tracking:0.05em;}
+body.bootiq-presentation .kit-matrix--swot .kit-matrix-card:nth-child(odd) {padding-left:112px;}
+body.bootiq-presentation .kit-matrix--swot .kit-matrix-card:nth-child(even) {padding-right:112px;}
+body.bootiq-presentation .kit-matrix-letter {position:absolute;top:30px;left:24px;width:64px;height:72px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#222;--presentation-size:48px;--presentation-weight:550;--presentation-leading:1.1;--presentation-tracking:0.05em;}
+body.bootiq-presentation .kit-matrix-card:nth-child(even) .kit-matrix-letter {left:auto;right:24px;}
+
+/* Editable relationship diagrams; connectors always stay below text. */
+body.bootiq-presentation .kit-connectors {position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+body.bootiq-presentation :is(.kit-six-hub,.kit-service-map,.kit-circle-process) {position:relative;isolation:isolate;flex-shrink:0;}
+body.bootiq-presentation .kit-six-hub {height:400px;}
+body.bootiq-presentation .kit-hub-list {position:absolute;top:0;width:596px;display:grid;gap:24px;z-index:1;}
+body.bootiq-presentation .kit-hub-list--left {left:0;}
+body.bootiq-presentation .kit-hub-list--right {right:0;}
+body.bootiq-presentation .kit-hub-card {height:112px;display:flex;align-items:center;gap:20px;padding:20px;border:1px solid #555;border-radius:16px;background:#202020;}
+body.bootiq-presentation .kit-hub-card p {margin:0;}
+body.bootiq-presentation .kit-hub-number {display:flex;align-items:center;justify-content:center;width:60px;height:60px;flex-shrink:0;background:#303030;border-radius:12px;}
+body.bootiq-presentation .kit-hub-center {position:absolute;left:686px;top:60px;width:280px;height:280px;border-radius:50%;background:#ffcc00;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;z-index:1;--presentation-color:#191919;--presentation-size:28px;--presentation-weight:550;--presentation-leading:1.2;--presentation-tracking:.05em;}
+body.bootiq-presentation .kit-service-map {height:500px;}
+body.bootiq-presentation .kit-service-node {position:absolute;width:500px;height:110px;display:block;padding:15px 24px;text-align:center;border:2px solid #666;border-radius:24px;background:#202020;z-index:1;}
+body.bootiq-presentation .kit-service-node--1 {left:100px;top:0;}
+body.bootiq-presentation .kit-service-node--2 {right:100px;top:0;}
+body.bootiq-presentation .kit-service-node--3 {left:0;top:195px;display:block;padding-top:32px;}
+body.bootiq-presentation .kit-service-node--4 {right:0;top:195px;}
+body.bootiq-presentation .kit-service-node--5 {left:100px;bottom:0;display:block;padding-top:32px;}
+body.bootiq-presentation .kit-service-node--6 {right:100px;bottom:0;display:block;padding-top:32px;}
+body.bootiq-presentation .kit-service-center {position:absolute;left:686px;top:110px;width:280px;height:280px;border:2px solid #777;border-radius:50%;background:#202020;display:block;padding:80px 20px;text-align:center;z-index:1;--presentation-size:48px;--presentation-weight:550;--presentation-leading:1.2;--presentation-tracking:.05em;}
+body.bootiq-presentation .kit-process-slide {gap:24px;padding-top:110px;padding-bottom:140px;}
+body.bootiq-presentation .kit-circle-process {height:450px;}
+body.bootiq-presentation .kit-process-list {list-style:none;padding:0;margin:0;}
+body.bootiq-presentation .kit-process-circle {position:absolute;left:var(--step-x);top:var(--step-y);width:220px;height:220px;padding:20px 12px;border:3px solid #ffcc00;border-radius:50%;background:#202020;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:1;}
+body.bootiq-presentation .kit-process-circle p {margin:14px 0 0;}
+body.bootiq-presentation .kit-process-circle--filled {background:#ffcc00;--presentation-color:#191919;}
+body.bootiq-presentation .kit-proof-row {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;}
+body.bootiq-presentation .kit-proof-row > div {padding-left:24px;border-left:1px solid #555;}
+body.bootiq-presentation .kit-proof-row p {margin:0 0 12px;}
+
+/* Separate the process diagram from its supporting proof section. */
+body.bootiq-presentation .kit-process-slide > .kit-proof-row {margin-top:48px;}
+
+/* Competence demos: short editable copy, fixed readable type, optional artwork slot. */
+body.bootiq-presentation .kit-competence-grid {grid-template-rows:repeat(2,264px);gap:28px;}
+body.bootiq-presentation .kit-competence-grid .kit-card {padding:30px 32px;}
+body.bootiq-presentation .kit-competence-grid h3 {margin:0 0 22px;}
+body.bootiq-presentation .kit-competence-wide {grid-column:span 2;}
+body.bootiq-presentation .kit-competence-highlight {padding:32px;display:flex;flex-direction:column;justify-content:center;gap:20px;background:#ffcc00;border-radius:16px;--presentation-color:#191919;}
+body.bootiq-presentation .kit-highlight-title {--presentation-size:28px;--presentation-weight:550;--presentation-leading:1.2;--presentation-tracking:.05em;}
+body.bootiq-presentation .kit-work-sample {margin:0;padding:32px;border:1px dashed #666;border-radius:16px;display:flex;flex-direction:column;justify-content:space-between;background:#191919;}
+body.bootiq-presentation .kit-work-sample img {width:100%;height:100%;object-fit:contain;}
+body.bootiq-presentation .kit-work-sample:has(img) {padding:16px;border:0;}
+body.bootiq-presentation .kit-client-logos {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(3,150px);gap:48px 36px;align-items:center;}
+body.bootiq-presentation .kit-client-logos figure {margin:0;display:flex;align-items:center;justify-content:center;padding:20px;height:150px;}
+body.bootiq-presentation .kit-client-logos img {display:block;width:100%;height:90px;object-fit:contain;}
+
+/* Topic-specific icons in every competence segment. */
+body.bootiq-presentation .kit-competence-grid {grid-template-rows:repeat(2,320px);}
+body.bootiq-presentation .kit-competence-grid .kit-card {padding:28px 32px;}
+body.bootiq-presentation .kit-competence-grid .kit-competence-heading {position:relative;padding-left:0;min-height:0;margin:0 0 16px;}
+body.bootiq-presentation .kit-competence-icon {display:block;width:36px;height:36px;flex-shrink:0;object-fit:contain;}
+body.bootiq-presentation .kit-competence-heading .kit-competence-icon {position:static;margin:0 0 16px;}
+body.bootiq-presentation .kit-benefit-label {display:flex;flex-direction:column;align-items:flex-start;gap:16px;}
+
+/* Reusable optional contact card for any competence grid. */
+body.bootiq-presentation .kit-contact-card {padding:28px 32px;background:#ffcc00;border-radius:16px;display:flex;flex-direction:column;align-items:flex-start;--presentation-color:#191919;}
+body.bootiq-presentation .kit-contact-card .kit-competence-icon {margin-bottom:16px;}
+body.bootiq-presentation .kit-contact-card h3 {--presentation-color:#191919;margin:0 0 16px;}
+body.bootiq-presentation .kit-contact-card p {margin:0;}
+body.bootiq-presentation .kit-contact-card p:last-child {margin-top:auto;overflow-wrap:anywhere;}
+
+/* Reference templates: separate mockup above every card, or beside case text. */
+body.bootiq-presentation .kit-reference-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;}
+body.bootiq-presentation .kit-reference-grid:has(> :only-child) {grid-template-columns:minmax(0,1fr);max-width:800px;}
+body.bootiq-presentation .kit-reference-grid:has(> :nth-child(2):last-child) {grid-template-columns:repeat(2,minmax(0,1fr));}
+body.bootiq-presentation .kit-reference-item {display:flex;flex-direction:column;min-width:0;gap:20px;}
+body.bootiq-presentation .kit-reference-media {margin:0;height:230px;display:flex;align-items:center;justify-content:center;min-width:0;}
+body.bootiq-presentation .kit-reference-placeholder {width:100%;height:100%;border:1px dashed #666;border-radius:16px;background:#191919;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;padding:24px;}
+body.bootiq-presentation .kit-reference-media img {display:block;width:100%;height:100%;object-fit:contain;}
+body.bootiq-presentation .kit-reference-copy {min-height:310px;flex:1;}
+body.bootiq-presentation .kit-reference-copy h3 {margin:24px 0 20px;}
+body.bootiq-presentation .kit-reference-logo {height:48px;display:flex;align-items:center;}
+body.bootiq-presentation .kit-reference-logo img {max-width:220px;max-height:48px;object-fit:contain;}
+body.bootiq-presentation .kit-reference-detail {display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center;}
+body.bootiq-presentation .kit-reference-detail > .kit-reference-media {height:550px;}
+body.bootiq-presentation .kit-reference-story h3 {margin:28px 0 16px;}
+body.bootiq-presentation .kit-reference-story p {margin:0 0 24px;}
+
+/* Mockup overlaps the panel edge, never its copy. */
+body.bootiq-presentation .kit-reference-item {gap:0;isolation:isolate;}
+body.bootiq-presentation .kit-reference-item > .kit-reference-media {position:relative;z-index:2;height:260px;margin-bottom:-80px;padding:0 24px;}
+body.bootiq-presentation .kit-reference-item > .kit-reference-copy {position:relative;z-index:1;padding-top:104px;min-height:390px;}
+
+/* Group structure supplied by BOOTIQ: five brands with shared parent. */
+body.bootiq-presentation .kit-group-tree {position:relative;margin-top:16px;}
+body.bootiq-presentation .kit-group-parent {position:relative;width:240px;height:140px;margin:0 auto 48px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:20px;}
+body.bootiq-presentation .kit-group-parent img {width:147.33px;height:85.33px;object-fit:contain;}
+body.bootiq-presentation .kit-group-parent::after {content:"";position:absolute;left:50%;top:100%;height:48px;border-left:2px solid #555;}
+body.bootiq-presentation .kit-group-companies {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;}
+body.bootiq-presentation .kit-group-company {position:relative;min-width:0;text-align:center;}
+body.bootiq-presentation .kit-group-company::before {content:"";position:absolute;top:-24px;left:50%;height:24px;border-left:2px solid #555;}
+body.bootiq-presentation .kit-group-company:not(:last-child)::after {content:"";position:absolute;top:-24px;left:50%;width:calc(100% + 20px);border-top:2px solid #555;}
+body.bootiq-presentation .kit-group-logo {height:140px;border-radius:20px;background:#fff;display:flex;align-items:center;justify-content:center;padding:24px;}
+body.bootiq-presentation .kit-group-logo--bootiq {background:#ffcc00;}
+body.bootiq-presentation .kit-group-logo img {display:block;width:180px;max-width:100%;height:88px;object-fit:contain;}
+body.bootiq-presentation .kit-group-company p {margin:20px 0 0;}
+
+/* BOOTIQ company introduction: facts/map and editable capability lists. */
+body.bootiq-presentation .kit-about-facts-body {display:grid;grid-template-columns:760px minmax(0,1fr);gap:56px;align-items:center;}
+body.bootiq-presentation .kit-about-metrics {display:flex;flex-direction:column;gap:24px;}
+body.bootiq-presentation .kit-about-metrics p {margin:12px 0 0;}
+body.bootiq-presentation .kit-about-map {height:733.333px;margin:0;}
+body.bootiq-presentation .kit-about-map img {display:block;width:100%;height:100%;object-fit:contain;}
+body.bootiq-presentation .kit-about-capabilities {gap:48px;}
+body.bootiq-presentation .kit-about-section h3 {margin:0 0 28px;}
+body.bootiq-presentation :is(.kit-industry-tags,.kit-technology-list,.kit-partner-list) {list-style:none;padding:0;margin:0;}
+body.bootiq-presentation .kit-industry-tags {display:flex;flex-wrap:wrap;gap:20px 24px;}
+body.bootiq-presentation .kit-industry-tags li {padding:10px 22px;border:1px solid #555;border-radius:10px;background:#242424;}
+body.bootiq-presentation .kit-technology-list {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:28px 20px;}
+body.bootiq-presentation .kit-technology-list li {padding:10px 0;}
+body.bootiq-presentation .kit-partner-list {display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:24px;align-items:center;}
+body.bootiq-presentation .kit-partner-list li {padding:12px 0;}
+
+/* Original technology and partner logos from BOOTIQ; preserve brand artwork. */
+body.bootiq-presentation :is(.kit-technology-list,.kit-partner-list) li {display:flex;align-items:center;justify-content:flex-start;min-width:0;}
+body.bootiq-presentation .kit-technology-list img {display:block;width:100%;max-width:170px;height:48px;object-fit:contain;object-position:left center;}
+body.bootiq-presentation .kit-partner-list img {display:block;width:100%;height:48px;object-fit:contain;object-position:left center;}
+
+/* Data-authored planning layouts; presentation-only, minimum B3 text. */
+body.bootiq-presentation .kit-planning {gap:28px;}
+body.bootiq-presentation .kit-plan {display:grid;grid-template-columns:240px minmax(0,1fr);gap:14px 24px;}
+body.bootiq-presentation .kit-plan-label {display:flex;align-items:center;justify-content:center;padding:14px;border:1px solid #666;border-radius:10px;text-align:center;background:#202020;}
+body.bootiq-presentation .kit-plan-axis {display:grid;grid-template-columns:repeat(var(--periods),minmax(0,1fr));gap:6px;}
+body.bootiq-presentation .kit-plan-axis span {padding:14px 4px;text-align:center;border:1px solid #666;border-radius:8px;}
+body.bootiq-presentation .kit-plan-track {display:grid;grid-template-columns:repeat(var(--periods),minmax(0,1fr));grid-template-rows:repeat(var(--lanes),minmax(46px,auto));gap:8px 6px;align-items:stretch;background:repeating-linear-gradient(to right,transparent 0,transparent calc(100% / var(--periods) - 1px),#333 calc(100% / var(--periods) - 1px),#333 calc(100% / var(--periods)));}
+body.bootiq-presentation .kit-plan-bar {min-width:0;padding:8px 12px;border-radius:7px;border:1px solid #aaa;background:#292929;display:flex;align-items:center;}
+body.bootiq-presentation .kit-plan-bar--active {background:#ffcc00;border-color:#ffcc00;--presentation-color:#191919;}
+body.bootiq-presentation .kit-plan-bar--done {background:#555;border-color:#777;}
+body.bootiq-presentation .kit-plan-legend {display:flex;gap:36px;}
+body.bootiq-presentation .kit-board {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;}
+body.bootiq-presentation .kit-board-column {display:flex;flex-direction:column;gap:20px;}
+body.bootiq-presentation .kit-board-column h3 {margin:0;padding:18px 12px;text-align:center;border:1px solid #777;border-radius:10px;}
+body.bootiq-presentation .kit-board-item {padding:24px;background:#252525;border-radius:12px;border-top:3px solid #666;}
+body.bootiq-presentation .kit-board-column:nth-child(2) .kit-board-item {border-top-color:#ffcc00;}
+body.bootiq-presentation .kit-board-item p {margin:0;}
+body.bootiq-presentation .kit-board-item p+p {margin-top:12px;}
+body.bootiq-presentation .kit-cost-table {width:100%;table-layout:fixed;border-collapse:separate;border-spacing:5px;}
+body.bootiq-presentation .kit-cost-table :is(th,td) {padding:14px 16px;border-radius:6px;text-align:left;background:#292929;}
+body.bootiq-presentation .kit-cost-table thead th {background:#ffcc00;--presentation-color:#191919;}
+body.bootiq-presentation .kit-cost-table tfoot :is(th,td) {background:#505050;--presentation-weight:550;}
+body.bootiq-presentation .kit-cost-table .kit-number {text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;}
+body.bootiq-presentation .kit-cost-notes {display:grid;grid-template-columns:1fr 1fr;gap:64px;}
+body.bootiq-presentation .kit-cost-notes h3 {margin:0 0 16px;}
+body.bootiq-presentation .kit-cost-notes p {margin:0;}
+body.bootiq-presentation .kit-cost-summary {display:flex;justify-content:space-between;gap:32px;padding:18px 24px;background:#292929;border-left:4px solid #ffcc00;}
+body.bootiq-presentation .kit-milestone-axis {position:relative;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:32px;height:510px;}
+body.bootiq-presentation .kit-milestone-axis::before {content:"";position:absolute;left:0;right:0;top:50%;border-top:3px solid #fff;}
+body.bootiq-presentation .kit-milestone-axis li {position:relative;}
+body.bootiq-presentation .kit-milestone-axis li::before {content:"";position:absolute;left:0;top:50%;height:44px;border-left:2px solid #ffcc00;}
+body.bootiq-presentation .kit-milestone-copy {position:absolute;top:calc(50% + 64px);left:0;right:0;}
+body.bootiq-presentation .kit-milestone-axis li:nth-child(even)::before {top:calc(50% - 44px);}
+body.bootiq-presentation .kit-milestone-axis li:nth-child(even) .kit-milestone-copy {top:auto;bottom:calc(50% + 64px);}
+body.bootiq-presentation .kit-milestone-copy h3 {margin:0 0 18px;}
+body.bootiq-presentation .kit-milestone-copy p {margin:0;}
+
+/* Chart placeholders: five-line narrative left, editable SVG right. */
+body.bootiq-presentation .kit-chart-layout {display:grid;grid-template-columns:740px minmax(0,1fr);gap:48px;align-items:center;}
+body.bootiq-presentation .kit-chart-copy {margin:0;}
+body.bootiq-presentation .kit-chart-panel {margin:0;padding:24px;background:#191919;border:1px solid #444;border-radius:16px;}
+body.bootiq-presentation .kit-chart-panel figcaption {margin-bottom:20px;}
+body.bootiq-presentation .kit-chart-panel svg {display:block;width:100%;height:auto;}
+body.bootiq-presentation .kit-chart-panel svg text {--presentation-size:24px;--presentation-leading:1.4;--presentation-weight:400;--presentation-tracking:0;--presentation-color:#bbbbbb;}
+body.bootiq-presentation .kit-chart-legend {display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:center;}
+body.bootiq-presentation .kit-chart-legend span {display:flex;align-items:center;gap:10px;}
+body.bootiq-presentation .kit-chart-legend i {display:block;width:16px;height:16px;border-radius:3px;}
+
+/* Optional client-logo strip below reference cards. */
+body.bootiq-presentation .slide[data-template="27-reference-cards"] {padding-top:100px;padding-bottom:130px;gap:24px;}
+body.bootiq-presentation .kit-reference-logo-strip {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:center;gap:40px;padding:16px 0 0;}
+body.bootiq-presentation .kit-reference-logo-strip img {display:block;justify-self:center;width:var(--logo-width,170px);max-width:100%;height:72px;object-fit:contain;}
+body.bootiq-presentation .kit-reference-logo-strip img[src$="/allianz.svg"] {--logo-width:176px;}
+body.bootiq-presentation .kit-reference-logo-strip img[src$="/wienerberger.svg"] {--logo-width:190px;}
+body.bootiq-presentation .kit-reference-logo-strip img[src$="/skoda.svg"] {--logo-width:190px;}
+body.bootiq-presentation .kit-reference-logo-strip img[src$="/metrostav.svg"] {--logo-width:180px;}
+body.bootiq-presentation .kit-reference-logo-strip img[src$="/konica-minolta.svg"] {--logo-width:120px;}
+body.bootiq-presentation .kit-reference-logo-strip img[src$="/dpd.svg"] {--logo-width:145px;}
+
+/* Quote alternatives to the main-message slide. */
+body.bootiq-presentation .kit-testimonial-feature {position:relative;width:100%;padding:32px 72px;margin:0;}
+body.bootiq-presentation .kit-testimonial-feature h2 {margin:0 0 44px;max-width:1300px;}
+body.bootiq-presentation :is(.kit-testimonial-feature,.kit-testimonial-card) blockquote {padding:0;margin:0;border:0;border-radius:0;background:none;box-shadow:none;font-style:normal;}
+body.bootiq-presentation :is(.kit-testimonial-feature,.kit-testimonial-card) blockquote p {margin:0;}
+body.bootiq-presentation .kit-testimonial-feature figcaption {margin-top:44px;text-align:right;}
+body.bootiq-presentation .kit-testimonial-mark {display:block;--presentation-size:92px;--presentation-leading:1;--presentation-weight:500;--presentation-tracking:0;--presentation-color:#ffcc00;height:72px;}
+body.bootiq-presentation .kit-testimonial-feature .kit-testimonial-mark {position:absolute;}
+body.bootiq-presentation .kit-testimonial-mark--open {right:0;top:24px;}
+body.bootiq-presentation .kit-testimonial-mark--close {left:0;bottom:24px;}
+body.bootiq-presentation .kit-testimonial-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;}
+body.bootiq-presentation .kit-testimonial-card {display:flex;flex-direction:column;min-height:600px;margin:0;}
+
+body.bootiq-presentation .kit-testimonial-card figcaption {margin-top:auto;padding-top:40px;text-align:right;}
+body.bootiq-presentation .kit-testimonial-grid:has(> :only-child) {grid-template-columns:minmax(0,1fr);max-width:900px;}
+body.bootiq-presentation .kit-testimonial-grid:has(> :nth-child(2):last-child) {grid-template-columns:repeat(2,minmax(0,1fr));}
+
+/* Image layouts: shared presentation components, never website styles. */
+body.bootiq-presentation .kit-image-slide {overflow:hidden;}
+body.bootiq-presentation .kit-image-split {display:grid;grid-template-columns:780px minmax(0,1fr);gap:64px;align-items:center;}
+body.bootiq-presentation .kit-image-copy {display:flex;flex-direction:column;gap:32px;text-align:left;min-width:0;}
+body.bootiq-presentation .kit-image-copy > * {margin:0;}
+body.bootiq-presentation .kit-image-frame {margin:0;min-width:0;height:580px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+body.bootiq-presentation .kit-image-frame img {display:block;width:100%;height:100%;object-fit:contain;border:0;border-radius:0;box-shadow:none;}
+body.bootiq-presentation .kit-image-bleed .kit-image-frame {width:1040px;height:640px;}
+body.bootiq-presentation .kit-image-background > .kit-image-copy {position:relative;z-index:2;width:780px;}
+body.bootiq-presentation .kit-image-background > .kit-image-backdrop {position:absolute;inset:24px 24px 24px 80px;z-index:0;max-width:none;pointer-events:none;overflow:hidden;}
+body.bootiq-presentation .kit-image-backdrop img {width:100%;height:100%;object-fit:cover;object-position:right center;opacity:.55;}
+body.bootiq-presentation .kit-image-backdrop::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#151515 0%,rgba(21,21,21,.98) 44%,rgba(21,21,21,.6) 62%,rgba(21,21,21,.12) 100%);}
+body.bootiq-presentation .kit-image-gallery-slide {justify-content:flex-start;padding-top:180px;}
+body.bootiq-presentation .kit-image-gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:28px;height:600px;}
+body.bootiq-presentation .kit-image-gallery .kit-image-frame {height:100%;}
+body.bootiq-presentation .kit-image-gallery[data-count="1"] {grid-template-columns:1fr;}
+body.bootiq-presentation .kit-image-gallery[data-count="3"] {grid-template-columns:repeat(3,minmax(0,1fr));}
+
+/* Full-width gallery placeholders; real informational images can retain contain. */
+body.bootiq-presentation .kit-image-gallery .kit-image-frame img {object-fit:cover;}
+body.bootiq-presentation .kit-image-gallery .kit-image-frame img[data-fit="contain"] {object-fit:contain;}
+body.bootiq-presentation .kit-image-background .kit-image-backdrop::after {background:linear-gradient(180deg,rgba(21,21,21,.85),transparent 22%,transparent 78%,rgba(21,21,21,.85)),linear-gradient(90deg,#151515 0%,rgba(21,21,21,.98) 44%,rgba(21,21,21,.6) 62%,rgba(21,21,21,.12) 100%);}
+
+/* Chart slides: all copy belongs to the left column. */
+body.bootiq-presentation .kit-chart-text {display:flex;flex-direction:column;gap:32px;min-width:0;text-align:left;}
+body.bootiq-presentation .kit-chart-text > * {margin:0;max-width:100%;}
+body.bootiq-presentation .kit-chart-text h2 {overflow-wrap:break-word;}
+body.bootiq-presentation .kit-chart-visual {min-width:0;}
+
+body.bootiq-presentation .kit-about-facts-copy {display:flex;flex-direction:column;gap:28px;min-width:0;text-align:left;}
+body.bootiq-presentation .kit-about-facts-copy > * {margin:0;max-width:100%;}
+body.bootiq-presentation .kit-about-facts-visual {min-width:0;}
+
+body.bootiq-presentation .slide .kit-yellow-surface {
+  background-color: #ffcc00;
+  color: #191919;
+}
+body.bootiq-presentation .slide .kit-yellow-surface,
+body.bootiq-presentation .slide .kit-yellow-surface * {
+  --presentation-color: #191919;
+}
+
+/* Functional presentation colours. Use only when supported by the content. */
+body.bootiq-presentation [data-tone="danger"] {--semantic-bg:#38272c;--semantic-border:#69434d;--semantic-text:#efc1c8;}
+body.bootiq-presentation [data-tone="warning"] {--semantic-bg:#352d24;--semantic-border:#65513b;--semantic-text:#e5c9a6;}
+body.bootiq-presentation [data-tone="success"] {--semantic-bg:#24332b;--semantic-border:#425e4c;--semantic-text:#bdddc8;}
+body.bootiq-presentation [data-tone="info"] {--semantic-bg:#232d34;--semantic-border:#475864;--semantic-text:#c5d7e3;}
+body.bootiq-presentation .kit-semantic-tag {
+  display:inline-block;padding:2px 12px;border-radius:8px;
+  background:var(--semantic-bg,#232d34);
+  box-shadow:inset 0 0 0 1px var(--semantic-border,#475864);
+  color:var(--semantic-text,#c5d7e3);
+  --presentation-color:var(--semantic-text,#c5d7e3);
+  --presentation-weight:550;font-weight:550;
+}
+body.bootiq-presentation .kit-semantic-panel {
+  padding:32px;border-radius:16px;
+  background:var(--semantic-bg,#232d34);
+  border:1px solid var(--semantic-border,#475864);
+  color:#ffffff;--presentation-color:#ffffff;
+}
+
+/* Neutral content surfaces share the approved card finish; diagram geometry stays intact. */
+body.bootiq-presentation :is(.kit-matrix-card,.kit-hub-card,.kit-chart-panel) {
+  background:var(--presentation-card-gradient) var(--presentation-card-bg);
+  border-color:var(--presentation-card-border);
+}
+body.bootiq-presentation :is(.kit-competence-highlight,.kit-contact-card,.kit-semantic-panel) {
+  border-radius:var(--presentation-card-radius);
+}
+body.bootiq-presentation .slide .kit-yellow-surface {background-image:none;}
+
+/* Shared modern office map, including editable city labels. */
+body.bootiq-presentation .kit-office-map {display:flex;align-items:center;justify-content:center;}
+body.bootiq-presentation .kit-office-map-art {position:relative;width:100%;aspect-ratio:1;flex:none;}
+body.bootiq-presentation .kit-office-map-art img {width:100%;height:100%;object-fit:contain;}
+body.bootiq-presentation .kit-office-map-art span {position:absolute;color:#fff;white-space:nowrap;text-shadow:0 2px 8px #000;}
+body.bootiq-presentation .kit-office-map-art .city-prague {top:7%;left:65%;}
+body.bootiq-presentation .kit-office-map-art .city-plzen {top:18%;left:4%;}
+body.bootiq-presentation .kit-office-map-art .city-brno {top:20%;right:3%;}
+body.bootiq-presentation .kit-office-map-art .city-jihlava {bottom:1%;left:9%;}
+body.bootiq-presentation .kit-office-map-art .city-bratislava {bottom:-2%;right:9%;}
+
+/* Sales overview: six complete service descriptions and contextual topic tags. */
+body.bootiq-presentation .kit-services-overview {padding:88px 134px 80px;gap:0;justify-content:flex-start;}
+body.bootiq-presentation .kit-services-heading {display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:end;}
+body.bootiq-presentation .kit-services-heading h2 {margin:16px 0 0;}
+body.bootiq-presentation .kit-services-heading p {margin:0;}
+body.bootiq-presentation .kit-services-cards {margin-top:64px;grid-template-rows:repeat(2,auto);gap:28px;}
+body.bootiq-presentation .kit-services-cards .kit-card {display:flex;flex-direction:column;padding:24px;gap:16px;}
+body.bootiq-presentation .kit-services-cards h3 {margin:0;}
+body.bootiq-presentation .kit-service-tags {display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px;}
+body.bootiq-presentation .kit-service-tags span {display:inline-block;padding:5px 12px;border-radius:8px;background:rgba(255,255,255,.07);--presentation-color:#bbb;}
